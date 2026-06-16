@@ -1,4 +1,4 @@
-# BookStore — Trabajo Final
+# BookStore
 
 A full-stack Book Store SPA. Only registered users can manage books (CRUD). The frontend is vanilla JavaScript; the backend is Node.js + Express with JWT authentication.
 
